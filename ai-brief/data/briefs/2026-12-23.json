@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-23",
+  "oneliner": "산업·금융 특화 AI 전문성 심화 속에 전문가 권리 침해 소송과 미 수출통제 파장이 확산되고 있습니다.",
+  "items": [
+    {
+      "category": "korea",
+      "title": "포스코DX, 사장 직속 AI 조직 신설… 내년 제조·사무 AX 대외 사업화",
+      "summary": "포스코DX가 대표 직속으로 'AX사업센터'와 '피지컬AI사업추진센터'를 신설하고 판교에 로봇경험(RX)센터를 구축했습니다. 회사는 제철소 크레인과 리클레이머 등에 적용된 'AI 오퍼레이터' 기반 피지컬 AI와 업무용 자체 통합 플랫폼 '에이전티' 에이전틱 AI를 양대 축으로 개발을 진행하고 있습니다. 그룹 내 검증을 거쳐 내년부터 비철금속, 조선 등 외부 기업으로 대외 사업을 본격 추진합니다.",
+      "why": "제조 현장(OT)과 IT를 통합하는 피지컬 AI와 내부 업무용 에이전트의 내재화 후 대외 판매 전략은 전형적인 B2B AX 롤모델입니다. AX 기획자는 내부 공정 검증을 거친 AI 에이전트를 자사 외부 사업화 자산으로 전환하는 체계를 참고할 수 있습니다.",
+      "source_name": "ZDNet Korea",
+      "source_date": "12.23",
+      "source_url": "https://zdnet.co.kr/view?no=20261223102847"
+    },
+    {
+      "category": "model",
+      "title": "오픈AI, 금융 특화 'ChatGPT' 전격 업데이트… GPT-6.3 아스트라 탑재",
+      "summary": "오픈AI가 GPT-6.3 아스트라 모델 기반의 'ChatGPT for Financial Services' 업데이트를 발표했습니다. 56개 투자은행 업무 평가에서 50.9%를 기록해 클로드 페이블 5.2(46.8%) 대비 높은 성능을 보였으며 과제당 비용은 약 70% 절감했습니다. 공시와 주석 검색 능력을 높인 전용 인덱스와 함께 기업 스크리너, 이메일 서식 비교, 오피스(Excel·PPT) 연동 기능을 추가했습니다.",
+      "why": "범용 LLM 활용을 넘어 세부 각주와 주석 수준의 전문 추론 능력이 오피스 워크플로우와 직접 통합되는 양상을 보여줍니다. 산업별 AX 기획 시 단순 질의응답 형태가 아닌 전용 검색 인덱스와 도메인 워크플로우 결합도를 우선 평가해야 합니다.",
+      "source_name": "OpenAI",
+      "source_date": "12.23",
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "category": "practice",
+      "title": "그래머리, AI 전문가 무단 도용 소송에 350만 달러 합의… 사전 동의 의무화",
+      "summary": "그래머리 모회사 슈퍼휴먼(Superhuman)이 전문가의 성명을 무단 활용한 AI 'Expert Review' 기능 관련 집단소송을 해결하기 위해 최대 350만 달러를 지급하기로 합의했습니다. 이는 해당 기능으로 얻은 수익의 4.5배를 초과하는 금액입니다. 슈퍼휴먼은 향후 유사 기능 도입 시 전문가의 사전 옵트인 동의와 보상을 의무화하고 3년간 전문가 자문 패널을 운영하기로 결정했습니다.",
+      "why": "AI 서비스 응답의 신뢰도를 높이기 위해 외부 전문가나 타인의 인적 자산을 무단 도용할 때 발생하는 퍼블리시티권 법적 리스크가 현실화되었습니다. 기획자는 AI 에이전트 개발 시 데이터 권리 침해를 막는 사전 옵트인(Opt-in) 가드레일을 설계해야 합니다.",
+      "source_name": "The Verge",
+      "source_date": "12.23",
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    },
+    {
+      "category": "policy",
+      "title": "(후속) 美 의회, 초강력 AI 칩 수출통제법 통과… 동맹국 규제 동기화 강제",
+      "summary": "미 하원이 AI OVERWATCH Act, Chip Security Act, Match Act를 통합한 '수출통제 현대화법'을 찬성 331표 무반대로 통과시켰습니다. 첨단 AI 칩 내 위치추적 기술 탑재를 의무화하고, Match Act를 통해 동맹국(EU, 일본)이 미국 수준으로 규제를 맞추지 않을 경우 미제 칩 접근을 차단하도록 규정했습니다. 이로 인해 ASML 등 글로벌 반도체 장비 업계의 매출 타격과 공급망 연쇄 차질 우려가 커지고 있습니다.",
+      "why": "미국의 기술 제재가 첨단 칩 위치 추적성 요구와 동맹국 기업 통제까지 확장되면서 IT 인프라 조달 리스크가 높아졌습니다. 글로벌 공급망에 의존하는 기업 AX 기획자는 AI 서버 hardware 자산 관리와 규제 동기화 파장에 대비한 예비 전략을 마련해야 합니다.",
+      "source_name": "Ars Technica",
+      "source_date": "12.23",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china"
+    }
+  ],
+  "concept": {
+    "term": "피지컬 AI",
+    "en": "Physical AI (물리적 환경과 상호작용하는 인공지능)",
+    "body": "피지컬 AI는 가상 공간의 텍스트나 소프트웨어 데이터 처리에 머물지 않고, 센서와 액추에이터를 이용해 현실의 물리적 환경(로봇, 산업 장비, 차량 등)을 인지하고 직접 제어하는 AI 시스템을 의미합니다. 마치 관현악단의 지휘자가 연주자들의 물리적 움직임을 조정하듯, 오프라인 현장 장비의 상태 데이터와 시뮬레이션을 결합하여 물리적 작업 제어 및 관제를 실시간으로 자율 수행합니다.",
+    "why": "포스코DX 소식처럼 제조·물류 등 전통 산업 현장의 AX 기획 시, 단순 사무 자동화(에이전틱 AI)를 넘어 물리 설비의 자율 가동을 달성하기 위한 피지컬 AI 기술 아키텍처 이해가 필수적입니다."
+  },
+  "generated_at": "2026-12-23T10:48:47+09:00",
+  "generated_by": "gemini/gemini-3.6-flash · RSS"
+}
